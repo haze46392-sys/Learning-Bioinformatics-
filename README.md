@@ -5,3 +5,4 @@ Turns out I could do some of the analysis we were waiting for, by myself, so the
 I took a Bioinformatics course but between graduating and running for heavy flow experiments, my mind was honestly just focusing on getting through the course.
 After the course was done, I also did some studying and learning R after my work, it was tough.
 But that was circa 2022.
+

@@ -5,4 +5,7 @@ Turns out I could do some of the analysis we were waiting for, by myself, so the
 I took a Bioinformatics course but between graduating and running for heavy flow experiments, my mind was honestly just focusing on getting through the course.
 After the course was done, I also did some studying and learning R after my work, it was tough.
 But that was circa 2022.
+Yesterday, I was completing a single cell RNA seq on R course, that had an assignment to use a publicly available data and analyse it, and I realized I was using a compiled filtered matrix of 6 samples, diseased and control together and I was making a UMAP.
+Then I realized I need to assign metadata info, and need to do a diseased versus control analysis.
+But I was analysing it all togethter in a UMAP.
 

@@ -7,5 +7,5 @@ After the course was done, I also did some studying and learning R after my work
 But that was circa 2022.
 Yesterday, I was completing a single cell RNA seq on R course, that had an assignment to use a publicly available data and analyse it, and I realized I was using a compiled filtered matrix of 6 samples, diseased and control together and I was making a UMAP.
 Then I realized I need to assign metadata info, and need to do a diseased versus control analysis.
-But I was analysing it all togethter in a UMAP.
+But I was analysing it all togethter in a UMAP. I felt the pain my Macbook air felt running all that. 
 
